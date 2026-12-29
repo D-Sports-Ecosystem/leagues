@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "1.1.0",
+  "schemaVersion": "1.2.0",
   "teams": [
     {
       "canonicalName": "HC Sierre",
@@ -12,10 +12,13 @@
         "Sierre",
         "Hockey Club Sierre"
       ],
-      "externalRefs": {},
+      "externalRefs": {
+        "apiSportsHockeyTeamId": "1475"
+      },
       "branding": {
         "primaryColor": "#E30613",
         "secondaryColor": "#FFCD00",
+        "alternateColor": "#FFCD00",
         "logoUrl": "https://hcsierre.ch/wp-content/uploads/2026/04/HC-SIERRE-logo.png",
         "logoPath": "teams/assets/SL/hc-sierre/logo.png",
         "sources": [
@@ -30,6 +33,12 @@
             "citation": "https://hcsierre.ch/wp-content/uploads/2026/04/HC-SIERRE-logo.png",
             "quality": "official_mark",
             "note": "Official roundel (red disc, gold sun and S, wordmark HC SIERRE VALAIS) from hcsierre.ch, 1014×1014 transparent PNG. No reuse licence is embedded in the file or stated on the 28 Apr 2026 identity release. Included under this repository's fair-use practice for ecosystem branding; production logo sync copies this path to Team.logo for display. Not a Commons licence and not cleared for commercial creative."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://hcsierre.ch/",
+            "quality": "official_team_site",
+            "note": "Sierre has no separate third kit; the club's site carries a single red-and-gold palette (#E30613 red, #FFD83D gold in the page CSS) and the gold is the only non-red club colour. Gold is carried as the alternate so a red-versus-red matchup has somewhere to move to. Because Sierre only has the one non-red club colour, alternateColor intentionally duplicates secondaryColor."
           }
         ]
       },
@@ -48,10 +57,13 @@
         "HC Südtirol",
         "Bolzano Foxes"
       ],
-      "externalRefs": {},
+      "externalRefs": {
+        "apiSportsHockeyTeamId": "744"
+      },
       "branding": {
         "primaryColor": "#F97316",
         "secondaryColor": "#1A1A1A",
+        "alternateColor": "#FFFFFF",
         "logoUrl": "https://upload.wikimedia.org/wikipedia/en/1/1d/HCB_South_Tyrol_logo.svg",
         "logoPath": "teams/assets/ICEHL/hc-bolzano/logo.svg",
         "sources": [
@@ -66,6 +78,12 @@
             "citation": "https://en.wikipedia.org/wiki/File:HCB_South_Tyrol_logo.svg",
             "quality": "wikipedia_en_nonfree",
             "note": "Wikipedia fair-use logo."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://it.wikipedia.org/wiki/HC_Bolzano",
+            "quality": "encyclopedic_summary",
+            "note": "Bolzano's stated club colours are white and red ('Colori sociali: Bianco e rosso'); the orange/black Foxes mark is a modern accent on top of that. White is the light kit base and the only Bolzano colour that is neither the orange primary nor the near-black secondary."
           }
         ]
       },
@@ -88,11 +106,13 @@
         "hc-milano"
       ],
       "externalRefs": {
-        "eliteprospectsTeamId": "49763"
+        "eliteprospectsTeamId": "49763",
+        "apiSportsHockeyTeamId": "1110"
       },
       "branding": {
         "primaryColor": "#001428",
         "secondaryColor": "#B31B1E",
+        "alternateColor": "#C19A6B",
         "logoUrl": "https://files.eliteprospects.com/layout/logos/11a88649-1f0e-4ee1-9f87-aa01a969934f_large.png",
         "logoPath": "teams/assets/ICEHL/milano-hc/logo.png",
         "sources": [
@@ -113,6 +133,12 @@
             "citation": "https://sportal.eu/2026/06/01/milan-hockey-club-celebrates-green-light-for-ice-hockey-league/",
             "quality": "official_announcement",
             "note": "Club announcement lists social colors Blue, Red, White, and Gold."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://files.eliteprospects.com/layout/logos/11a88649-1f0e-4ee1-9f87-aa01a969934f_large.png",
+            "quality": "derived_from_logo",
+            "note": "Gold #C19A6B is the crown and outline colour already recorded for this crest, and gold is one of the four colours the club announced (Blue, Red, White, Gold). Estimated from the crest rather than a published hex sheet."
           }
         ]
       },
@@ -138,6 +164,7 @@
       "branding": {
         "primaryColor": "#BA0623",
         "secondaryColor": "#1A171B",
+        "alternateColor": "#FFFFFF",
         "logoUrl": "https://www.pioneers.hockey/wp-content/uploads/2022/06/Logo-Pioneers-Vorarlberg-1000px.png",
         "logoPath": "teams/assets/ICEHL/vorarlberg/logo.png",
         "sources": [
@@ -158,6 +185,12 @@
             "citation": "https://www.pioneers.hockey/wp-content/uploads/2022/06/Logo-Pioneers-Vorarlberg-1000px.png",
             "quality": "derived_from_logo",
             "note": "Estimated from the crest, not a published brand manual. Primary red #BA0623 is the banner; secondary black #1A171B is the shield field. White #FFFFFF is the third club colour (banner lettering and outline) and is not a separate branding field."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://en.wikipedia.org/wiki/Pioneers_Vorarlberg",
+            "quality": "encyclopedic_summary",
+            "note": "Red, black and white are the club's three colours; white is the banner lettering and outline on the crest. With red as primary and black as secondary, white is the only remaining club colour that reads on a dark surface."
           }
         ]
       },
@@ -180,6 +213,7 @@
       "branding": {
         "primaryColor": "#000000",
         "secondaryColor": "#FFED00",
+        "alternateColor": "#FFFFFF",
         "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/HCL_Black_Logo_No_BG.png",
         "logoPath": "teams/assets/NL/hockey-club-lugano/logo.png",
         "sources": [
@@ -194,6 +228,12 @@
             "citation": "https://commons.wikimedia.org/wiki/File:HCL_Black_Logo_No_BG.png",
             "quality": "wikimedia_commons",
             "note": "Commons file marked as copyrighted logo with fair-use rationale on file page; check license before redistribution."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://www.hclugano.ch/en/lugano_is_hockey_hcls_new_jersey.jspx2",
+            "quality": "official_team_site",
+            "note": "The club's own 2026/27 kit release states the jersey is 'predominantly black for home games and predominantly white for away games'. White is therefore the away base and is used as the alternate, per the away-base-first rule. The Bianconeri yellow stays the accent colour and is not carried here."
           }
         ]
       },
@@ -215,6 +255,7 @@
       "branding": {
         "primaryColor": "#E2001A",
         "secondaryColor": "#FFCC00",
+        "alternateColor": "#FFCC00",
         "logoUrl": "https://upload.wikimedia.org/wikipedia/en/7/70/SC_Bern_logo.svg",
         "logoPath": "teams/assets/NL/sc-bern/logo.svg",
         "sources": [
@@ -229,6 +270,12 @@
             "citation": "https://en.wikipedia.org/wiki/File:SC_Bern_logo.svg",
             "quality": "wikipedia_en_nonfree",
             "note": "Wikipedia fair-use logo."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://www.scb.ch/news/news/artikel/das-scb-dress-202627-ist-da/",
+            "quality": "official_club_announcement",
+            "note": "The club's 2026/27 dress release states SCB play at home in dominant black and away in traditional yellow. The away yellow is therefore the literal alternate kit colour."
           }
         ]
       },
@@ -250,6 +297,7 @@
       "branding": {
         "primaryColor": "#003A8A",
         "secondaryColor": "#FFD548",
+        "alternateColor": "#FFD548",
         "logoUrl": "https://upload.wikimedia.org/wikipedia/en/1/18/Barrie_Colts_Logo.svg",
         "logoPath": "teams/assets/OHL/barrie-colts/logo.svg",
         "sources": [
@@ -264,6 +312,12 @@
             "citation": "https://en.wikipedia.org/wiki/File:Barrie_Colts_Logo.svg",
             "quality": "wikipedia_en_nonfree",
             "note": "Wikipedia fair-use logo."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://teamcolorcodes.com/barrie-colts-color-codes/",
+            "quality": "aggregator",
+            "note": "Barrie's away kit is navy and the home kit white, so the gold trim colour is the only chromatic option that is neither. Gold is a current franchise colour (TruColor lists PANTONE 122 C #FED141 alongside the blue); #FFD548 is the value already recorded here."
           }
         ]
       },
@@ -285,6 +339,7 @@
       "branding": {
         "primaryColor": "#BF0C26",
         "secondaryColor": "#000000",
+        "alternateColor": "#BBBCBC",
         "logoUrl": "https://upload.wikimedia.org/wikipedia/en/6/64/Niagara_IceDogs_logo.svg",
         "logoPath": "teams/assets/OHL/niagara-icedogs/logo.svg",
         "sources": [
@@ -299,6 +354,12 @@
             "citation": "https://en.wikipedia.org/wiki/File:Niagara_IceDogs_logo.svg",
             "quality": "wikipedia_en_nonfree",
             "note": "Wikipedia fair-use logo."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://www.trucolor.net/portfolio/ontario-hockey-league-official-colors-1980-1981-through-present/",
+            "quality": "aggregator",
+            "note": "IceDogs franchise colours are black, red and white. TruColor records PANTONE Cool Gray 4 #BBBCBC as a supporting colour; with a red primary and a black secondary, that light grey is the only option that survives a dark surface. Aggregator value, not a club hex sheet."
           }
         ]
       },
@@ -321,6 +382,7 @@
       "branding": {
         "primaryColor": "#C5050C",
         "secondaryColor": "#FFFFFF",
+        "alternateColor": "#E1E5E7",
         "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Wisconsin_Badgers_logo.svg",
         "logoPath": "teams/assets/NCAA-BigTen/wisconsin-badgers/logo.svg",
         "sources": [
@@ -335,6 +397,12 @@
             "citation": "https://commons.wikimedia.org/wiki/File:Wisconsin_Badgers_logo.svg",
             "quality": "wikimedia_commons",
             "note": "Verify current trademark policy on Commons file page."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://brand.wisc.edu/visual-identity/colors/",
+            "quality": "official_university",
+            "note": "Light Gray #E1E5E7 is a published UW-Madison secondary digital colour. Badger Red and white are the primary pair, so the light grey is the only published non-red, non-white option; the brand guide caps secondary colours at 20% of a design."
           }
         ]
       },
@@ -357,6 +425,7 @@
       "branding": {
         "primaryColor": "#00274C",
         "secondaryColor": "#FFCB05",
+        "alternateColor": "#FFCB05",
         "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Michigan_Wolverines_logo.svg",
         "logoPath": "teams/assets/NCAA-BigTen/michigan-wolverines/logo.svg",
         "sources": [
@@ -371,6 +440,12 @@
             "citation": "https://commons.wikimedia.org/wiki/File:Michigan_Wolverines_logo.svg",
             "quality": "wikimedia_commons",
             "note": "Verify trademark usage on file page."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://brand.umich.edu/design-resources/colors/",
+            "quality": "official_university",
+            "note": "Maize #FFCB05 is one of Michigan's two signature colours and the documented accessible pair for Blue #00274C. It is the club's alternate by definition: the away kit is maize."
           }
         ]
       },
@@ -393,6 +468,7 @@
       "branding": {
         "primaryColor": "#8A100B",
         "secondaryColor": "#D4AF37",
+        "alternateColor": "#D4AF37",
         "logoUrl": "https://upload.wikimedia.org/wikipedia/en/9/96/Boston_College_Eagles_logo.svg",
         "logoPath": "teams/assets/NCAA-HockeyEast/boston-college-eagles/logo.svg",
         "sources": [
@@ -407,6 +483,12 @@
             "citation": "https://en.wikipedia.org/wiki/File:Boston_College_Eagles_logo.svg",
             "quality": "wikipedia_en_nonfree",
             "note": "Wikipedia fair-use logo."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://www.bc.edu/content/bc-web/styles/bc-web-style-guide/color.html",
+            "quality": "official_university",
+            "note": "Gold is the second BC colour (PMS 874 C in communications docs); #D4AF37 is the screen approximation already recorded for this club. Maroon and gold is the classic BC pairing."
           }
         ]
       },
@@ -429,6 +511,7 @@
       "branding": {
         "primaryColor": "#003263",
         "secondaryColor": "#FFFFFF",
+        "alternateColor": "#ED6F48",
         "logoUrl": "https://upload.wikimedia.org/wikipedia/en/d/d3/Maine_Black_Bears_logo.svg",
         "logoPath": "teams/assets/NCAA-HockeyEast/maine-black-bears/logo.svg",
         "sources": [
@@ -443,6 +526,12 @@
             "citation": "https://en.wikipedia.org/wiki/File:Maine_Black_Bears_logo.svg",
             "quality": "wikipedia_en_nonfree",
             "note": "Wikipedia fair-use logo."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://umaine.edu/marcom/brand/visual-identity/",
+            "quality": "official_university",
+            "note": "Orange #ED6F48 (PANTONE 7417 C) is a published UMaine accent-palette colour. Maine Blue #79BDE8 was rejected as the alternate because it sits only 6 degrees from the navy primary, which is exactly the lighter-shade-of-the-primary case the sourcing rule forbids. Orange is the university's own accent, 190 degrees from the navy primary, and reads at 6.28:1 on #0D1117."
           }
         ]
       },
@@ -463,6 +552,7 @@
       "branding": {
         "primaryColor": "#C8102E",
         "secondaryColor": "#A2AAAD",
+        "alternateColor": "#A2AAAD",
         "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Chicago_Steel_Logo.png",
         "logoPath": "teams/assets/USHL/chicago-steel/logo.png",
         "sources": [
@@ -477,6 +567,12 @@
             "citation": "https://commons.wikimedia.org/wiki/File:Chicago_Steel_Logo.png",
             "quality": "wikimedia_commons",
             "note": "May depict legacy mark; replace when an openly licensed current primary logo is available."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://cbhshop.com/products/chicago-steel-new-black-replica-jersey",
+            "quality": "official_press_context",
+            "note": "The Steel's current alternate third jersey is black, which is unusable on a dark surface, so the silver already recorded for this club carries the alternate. Silver is the neutral in the red-and-silver mark introduced for 2026-27."
           }
         ]
       },
@@ -499,6 +595,7 @@
       "branding": {
         "primaryColor": "#00205B",
         "secondaryColor": "#FFFFFF",
+        "alternateColor": "#E5D8C6",
         "logoUrl": "https://upload.wikimedia.org/wikipedia/en/b/b6/Toronto_Maple_Leafs_2016_logo.svg",
         "logoPath": "teams/assets/NHL/toronto-maple-leafs/logo.svg",
         "sources": [
@@ -513,6 +610,12 @@
             "citation": "https://en.wikipedia.org/wiki/File:Toronto_Maple_Leafs_2016_logo.svg",
             "quality": "wikipedia_en_nonfree",
             "note": "Wikipedia fair-use NHL logo."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://news.sportslogos.net/2026/11/02/all-32-nhl-hometown-remix-uniforms-revealed-team-by-team-breakdown/hockey/",
+            "quality": "nhl_league_program",
+            "note": "The Leafs' 2026/27 Hometown Remix sweater is warm cream with navy, worn on five themed nights. Cream is the only alternate look the club has actually put on the ice this season; the black Flipside third from 2022-23 to 2025-26 is not confirmed to return."
           }
         ]
       },
@@ -533,6 +636,7 @@
       "branding": {
         "primaryColor": "#041E42",
         "secondaryColor": "#C8102E",
+        "alternateColor": "#B9975B",
         "logoUrl": "https://upload.wikimedia.org/wikipedia/en/4/43/Florida_Panthers_2016_logo.svg",
         "logoPath": "teams/assets/NHL/florida-panthers/logo.svg",
         "sources": [
@@ -547,6 +651,12 @@
             "citation": "https://en.wikipedia.org/wiki/File:Florida_Panthers_2016_logo.svg",
             "quality": "wikipedia_en_nonfree",
             "note": "Wikipedia fair-use NHL logo."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://www.nhl.com/panthers/team/brandguide",
+            "quality": "official_nhl_team",
+            "note": "Flat gold #B9975B (PMS 465 C) is the third colour in the club brand guide already cited for this team, and is the trim on both the red home and white away sweaters. Florida has no standing third jersey."
           }
         ]
       },
@@ -568,6 +678,7 @@
       "branding": {
         "primaryColor": "#4169E1",
         "secondaryColor": "#F5C842",
+        "alternateColor": "#F5C842",
         "logoUrl": "local-repo-asset",
         "logoPath": "teams/assets/DS/d-sports/logo.svg",
         "sources": [
@@ -582,6 +693,12 @@
             "citation": "internal d-sports-api public/dslogo.svg",
             "quality": "first_party_asset",
             "note": "Sourced from first-party project asset."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://docs.d-sports.io/",
+            "quality": "platform_brand",
+            "note": "The platform palette is a two-colour pair, royal blue and gold; gold is the alternate."
           }
         ]
       },
@@ -638,6 +755,7 @@
       "branding": {
         "primaryColor": "#0050A0",
         "secondaryColor": "#FFD200",
+        "alternateColor": "#FFD200",
         "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Logo_HC_Davos.svg",
         "logoPath": "teams/assets/NL/hc-davos/logo.svg",
         "sources": [
@@ -652,6 +770,12 @@
             "citation": "https://commons.wikimedia.org/wiki/File:Logo_HC_Davos.svg",
             "quality": "wikimedia_commons",
             "note": "Commons-hosted SVG logo."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://www.hcd.ch/",
+            "quality": "official_team_site",
+            "note": "Blue and yellow is the HCD pairing, and the away kit is the light one; yellow is the documented second colour and the only non-blue option."
           }
         ]
       },
@@ -673,6 +797,7 @@
       "branding": {
         "primaryColor": "#D71920",
         "secondaryColor": "#111111",
+        "alternateColor": "#FFFFFF",
         "logoUrl": "https://upload.wikimedia.org/wikipedia/en/d/d4/Lausanne_HC_logo.svg",
         "logoPath": "teams/assets/NL/lausanne-hc/logo.svg",
         "sources": [
@@ -687,6 +812,12 @@
             "citation": "https://en.wikipedia.org/wiki/File:Lausanne_HC_logo.svg",
             "quality": "wikipedia_en_nonfree",
             "note": "Wikipedia-hosted team logo SVG."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://planetehockey.com/lausanne-presentation-du-maillot-exterieur/",
+            "quality": "official_club_announcement",
+            "note": "The club's away jersey is a white base with the Lausanne city emblem and black and red accents. White is the literal away colour; with a red primary and a near-black secondary there is nothing else to move to."
           }
         ]
       },
@@ -709,6 +840,7 @@
       "branding": {
         "primaryColor": "#0057A8",
         "secondaryColor": "#E30613",
+        "alternateColor": "#E40613",
         "logoUrl": "https://upload.wikimedia.org/wikipedia/de/a/a4/Logo_ZSC_Lions.svg",
         "logoPath": "teams/assets/NL/zsc-lions-zurich/logo.svg",
         "sources": [
@@ -723,6 +855,12 @@
             "citation": "https://de.wikipedia.org/wiki/Datei:Logo_ZSC_Lions.svg",
             "quality": "wikipedia_de_logo",
             "note": "German Wikipedia logo file."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://www.zsclions.ch/",
+            "quality": "official_team_site",
+            "note": "The club site's own palette tokens are navy #002647, light blue #0092CC and red #E40613. Red is the ZSC accent that appears on the crest and on the away kit trim."
           }
         ]
       },
@@ -744,6 +882,7 @@
       "branding": {
         "primaryColor": "#007A53",
         "secondaryColor": "#F5C400",
+        "alternateColor": "#F5C400",
         "logoUrl": "https://upload.wikimedia.org/wikipedia/en/f/f6/London_Knights_logo.svg",
         "logoPath": "teams/assets/OHL/london-knights/logo.svg",
         "sources": [
@@ -758,6 +897,12 @@
             "citation": "https://en.wikipedia.org/wiki/File:London_Knights_logo.svg",
             "quality": "wikipedia_en_nonfree",
             "note": "Wikipedia-hosted OHL logo."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://chl.ca/ohl-knights/",
+            "quality": "official_team_site",
+            "note": "Green and gold is the Knights pairing and the away kit is the light one; gold is the only non-green club colour. TruColor records the current gold as PANTONE 123 C #FFC72C; #F5C400 is the value already recorded here."
           }
         ]
       },
@@ -779,6 +924,7 @@
       "branding": {
         "primaryColor": "#C32032",
         "secondaryColor": "#1F3A93",
+        "alternateColor": "#FFFFFF",
         "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Oshawa_Generals_Logo.svg",
         "logoPath": "teams/assets/OHL/oshawa-generals/logo.svg",
         "sources": [
@@ -793,6 +939,12 @@
             "citation": "https://commons.wikimedia.org/wiki/File:Oshawa_Generals_Logo.svg",
             "quality": "wikimedia_commons",
             "note": "Commons-hosted logo SVG."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://chl.ca/ohl-generals/",
+            "quality": "official_team_site",
+            "note": "Generals colours are red, blue and white and the away kit is white. The blue #041E42 is far too dark to serve as an away colour on a dark surface, so white carries it."
           }
         ]
       },
@@ -815,6 +967,7 @@
       "branding": {
         "primaryColor": "#C00000",
         "secondaryColor": "#000000",
+        "alternateColor": "#FFFFFF",
         "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Ottawa_67%27s_logo.svg",
         "logoPath": "teams/assets/OHL/ottawa-67s/logo.svg",
         "sources": [
@@ -829,6 +982,12 @@
             "citation": "https://commons.wikimedia.org/wiki/File:Ottawa_67%27s_logo.svg",
             "quality": "wikimedia_commons",
             "note": "Commons-hosted logo SVG."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://chl.ca/ohl-67s/",
+            "quality": "official_team_site",
+            "note": "The 67's away jersey is white with barber-pole stripes. White is the only club colour outside the red primary and the black secondary."
           }
         ]
       },
@@ -850,6 +1009,7 @@
       "branding": {
         "primaryColor": "#B5121B",
         "secondaryColor": "#111111",
+        "alternateColor": "#B9975B",
         "logoUrl": "https://upload.wikimedia.org/wikipedia/de/6/60/Kingston_Frontenacs.svg",
         "logoPath": "teams/assets/OHL/kingston-frontenacs/logo.svg",
         "sources": [
@@ -864,6 +1024,12 @@
             "citation": "https://de.wikipedia.org/wiki/Datei:Kingston_Frontenacs.svg",
             "quality": "wikipedia_de_logo",
             "note": "German Wikipedia vector logo file."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://www.trucolor.net/portfolio/ontario-hockey-league-official-colors-1980-1981-through-present/",
+            "quality": "aggregator",
+            "note": "Frontenacs franchise colours are black, gold and white; the club's own team page describes the dark and light jerseys as gold, black and white. TruColor records the current gold as PANTONE 465 C #B9975B. Aggregator value for the hex, official for the colour name."
           }
         ]
       },
@@ -886,6 +1052,7 @@
       "branding": {
         "primaryColor": "#C8102E",
         "secondaryColor": "#FFFFFF",
+        "alternateColor": "#FFFFFF",
         "logoUrl": "https://upload.wikimedia.org/wikipedia/en/b/bb/Sault_Ste._Marie_Greyhounds_logo.svg",
         "logoPath": "teams/assets/OHL/sault-ste-marie-greyhounds/logo.svg",
         "sources": [
@@ -900,11 +1067,957 @@
             "citation": "https://en.wikipedia.org/wiki/File:Sault_Ste._Marie_Greyhounds_logo.svg",
             "quality": "wikipedia_en_nonfree",
             "note": "Wikipedia-hosted OHL logo file."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://chl.ca/ohl-greyhounds/",
+            "quality": "official_team_site",
+            "note": "The Greyhounds wear a red home and a white away in the Detroit Red Wings template. With white already the recorded secondary and red the primary, white is also the away colour."
           }
         ]
       },
       "status": "active",
       "notes": null
+    },
+    {
+      "canonicalName": "EHC Visp",
+      "displayName": "EHC Visp",
+      "slug": "ehc-visp",
+      "leagueCode": "SL",
+      "country": "CH",
+      "category": "professional",
+      "aliases": [
+        "Visp",
+        "EHC Visp Lions",
+        "Visp Lions",
+        "EHC Wallis"
+      ],
+      "externalRefs": {
+        "apiSportsHockeyTeamId": "576"
+      },
+      "branding": {
+        "primaryColor": "#D20A11",
+        "secondaryColor": "#FFFFFF",
+        "alternateColor": "#FFFFFF",
+        "logoUrl": "https://www.ehc-visp.ch/templates/ehc-visp-2024/img/logo.svg",
+        "logoPath": "teams/assets/SL/ehc-visp/logo.svg",
+        "sources": [
+          {
+            "aspect": "colors",
+            "citation": "https://www.ehc-visp.ch/templates/ehc-visp-2024/css/template_styles23.css",
+            "quality": "official_team_site",
+            "note": "Red #D20A11 is the fill of the club crest SVG and also the accent token of the official site template CSS (209 declarations, with #AA0812 as its darker hover step). White is the second crest colour. The club describes the colours as Rot und Weiss in its own 2023 kit article."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://www.ehc-visp.ch/de/fancorner/fanshop/trikots",
+            "quality": "official_shop",
+            "note": "The club fanshop sells exactly two replica kits, Fandress Home and Fandress Away, and Visp has no third jersey. Red and white is the whole palette (EliteProspects also lists 'White + Red'), so white is the real away colour and there is nothing else to use. This is the case the issue allows: white as alternate because the club genuinely has no other colour."
+          },
+          {
+            "aspect": "logo",
+            "citation": "https://www.ehc-visp.ch/templates/ehc-visp-2024/img/logo.svg",
+            "quality": "official_mark",
+            "note": "Official crest SVG from the club's own site template, 85x109 units, transparent, two fills (#D20A11 red and white). Club copyright; included under this repository's fair-use practice for ecosystem branding. Not a Commons licence."
+          }
+        ]
+      },
+      "status": "active",
+      "notes": "The club the issue was raised for. Previously absent from this repo, which is why the API fell back to logo pixel extraction and produced the red-on-red score bar. Lonza Arena, Visp; 2026/27 Sky Swiss League."
+    },
+    {
+      "canonicalName": "EHC Arosa",
+      "displayName": "EHC Arosa",
+      "slug": "ehc-arosa",
+      "leagueCode": "SL",
+      "country": "CH",
+      "category": "professional",
+      "aliases": [
+        "Arosa",
+        "EHC Arosa 1924",
+        "SC Arosa"
+      ],
+      "externalRefs": {
+        "apiSportsHockeyTeamId": "903"
+      },
+      "branding": {
+        "primaryColor": "#004B93",
+        "secondaryColor": "#FFE400",
+        "alternateColor": "#FFE400",
+        "logoUrl": "https://www.ehcarosa.ch/resources/EHCArosa-Logo_rgb.svg",
+        "logoPath": "teams/assets/SL/ehc-arosa/logo.svg",
+        "sources": [
+          {
+            "aspect": "colors",
+            "citation": "https://www.ehcarosa.ch/assets/logos/logo_ehcarosa.svg",
+            "quality": "official_mark",
+            "note": "Blue #004B93 is the shield field and yellow #FFE400 the sun and border of the official crest SVG, with #1D1D1B black for the puck and wordmark. Eurohockey records the club colours as blue, yellow and white."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://www.ehcarosa.ch/assets/logos/logo_ehcarosa.svg",
+            "quality": "derived_from_logo",
+            "note": "Yellow is the crest's dominant second colour and the only chromatic option besides the blue. The club publishes no brand PDF and no third jersey, and its shop lists only Heim and Auswärts kits (the away kit is the light one). Estimated from the crest, not from a published hex sheet, and kept as the alternate because a white alternate would add a second neutral to a palette that already has none."
+          },
+          {
+            "aspect": "logo",
+            "citation": "https://www.ehcarosa.ch/resources/EHCArosa-Logo_rgb.svg",
+            "quality": "official_mark",
+            "note": "Official RGB crest SVG published by the club at ehcarosa.ch/resources, 282x256 units, transparent background. Club copyright, fair-use inclusion only."
+          }
+        ]
+      },
+      "status": "active",
+      "notes": "Nine-time Swiss champion, back in the second tier. Sport- und Kongresszentrum Arosa. Colours corroborated by Eurohockey (blue, yellow, white) and the club's own LinkedIn profile (yellow, blue and white)."
+    },
+    {
+      "canonicalName": "EHC Basel",
+      "displayName": "EHC Basel",
+      "slug": "ehc-basel",
+      "leagueCode": "SL",
+      "country": "CH",
+      "category": "professional",
+      "aliases": [
+        "Basel",
+        "EHC Basel 1932",
+        "EHC Basel Sharks",
+        "EHC Basel-Rotweiss",
+        "EHC Basel/KLH"
+      ],
+      "externalRefs": {
+        "apiSportsHockeyTeamId": "559"
+      },
+      "branding": {
+        "primaryColor": "#E30613",
+        "secondaryColor": "#000000",
+        "alternateColor": "#4FE28A",
+        "logoUrl": "https://ehcbasel.ch/wp-content/uploads/2020/07/EHC-Basel-Logo_500px.png",
+        "logoPath": "teams/assets/SL/ehc-basel/logo.png",
+        "sources": [
+          {
+            "aspect": "colors",
+            "citation": "https://ehcbasel.ch/wp-content/uploads/2020/07/EHC-Basel-Logo_500px.png",
+            "quality": "derived_from_logo",
+            "note": "Red #E30613 and black are the two colours of the official crest, sampled from the published 500x500 PNG (the club's kit designer refers to the EHC Basel appearance as the established corporate design). No brand PDF with hex values is published."
+          },
+          {
+            "aspect": "colors",
+            "citation": "https://de.wikipedia.org/wiki/EHC_Basel",
+            "quality": "encyclopedic_summary",
+            "note": "German Wikipedia records the club colours as 'rot, schwarz und weiss'. The 'Rotblau' that appears in older references is the name of the parent club SC Rotweiss (EHC Basel-Rotweiss, 1933-1990), not the current colour set."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://ehcbasel.ch/2024/10/3rd-jerseys/",
+            "quality": "official_club_announcement",
+            "note": "Basel's third jersey is green, chosen from Basilisk green, in the club's own words, because the normal away kit was too close to other clubs' home kits. Hex #4FE28A is estimated from the club's own published third-jersey artwork (ehcbasel.ch upload 2024/06/Design-ohne-Titel), which renders the basilisk green at #4FE28A over a very dark green body. Estimated, not a published brand hex."
+          },
+          {
+            "aspect": "logo",
+            "citation": "https://ehcbasel.ch/wp-content/uploads/2020/07/EHC-Basel-Logo_500px.png",
+            "quality": "official_mark",
+            "note": "Official crest PNG from the club's own WordPress uploads, 500x500, transparent. Club copyright, fair-use inclusion only."
+          }
+        ]
+      },
+      "status": "active",
+      "notes": "Swiss Cup winners 2024. St. Jakob-Arena. The club reworked its kit for 2026/27 with designer thiriet creative content: home and away differ mainly by inverting the colour order, and the away base is white. Note that 'Rotblau' in older sources is the parent club SC Rotweiss, not the current palette; the colours are red, black and white."
+    },
+    {
+      "canonicalName": "GDT Bellinzona Snakes",
+      "displayName": "GDT Bellinzona Snakes",
+      "slug": "gdt-bellinzona-snakes",
+      "leagueCode": "SL",
+      "country": "CH",
+      "category": "professional",
+      "aliases": [
+        "Bellinzona Snakes",
+        "GDT Bellinzona",
+        "Snakes",
+        "Bellinzona",
+        "Bellinzona Rockets"
+      ],
+      "externalRefs": {
+        "apiSportsHockeyTeamId": "577"
+      },
+      "branding": {
+        "primaryColor": "#E32021",
+        "secondaryColor": "#000000",
+        "alternateColor": "#FFFFFF",
+        "logoUrl": "https://www.gdtbellinzona.ch/wp-content/uploads/2024/07/Logo_GDT_2024.png",
+        "logoPath": "teams/assets/SL/gdt-bellinzona-snakes/logo.png",
+        "sources": [
+          {
+            "aspect": "colors",
+            "citation": "https://www.gdtbellinzona.ch/wp-content/uploads/2024/07/Logo_GDT_2024.png",
+            "quality": "derived_from_logo",
+            "note": "Red #E32021 and black are the two dominant colours of the official 2024 crest, sampled from the 3867x4120 transparent PNG the club publishes. The club site's own palette carries #FE0000 red and #191919 near-black, which corroborates the family."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://www.internationalhockeywiki.com/ihw/index.php/GDT_Bellinzona_Snakes",
+            "quality": "encyclopedic_summary",
+            "note": "Club colours are recorded as red, black and white. With red as primary and black as secondary, white is the only remaining club colour that survives a dark surface, and it is the light kit base. Secondary source for the colour list; the hex is the crest white."
+          },
+          {
+            "aspect": "logo",
+            "citation": "https://www.gdtbellinzona.ch/wp-content/uploads/2024/07/Logo_GDT_2024.png",
+            "quality": "official_mark",
+            "note": "Official 2024 crest from the club's WordPress uploads, 3867x4120 transparent PNG, including the GDT wordmark and the BELLINZONA banner. Club copyright, fair-use inclusion."
+          }
+        ]
+      },
+      "status": "active",
+      "notes": "Formerly HCB Ticino Rockets then Bellinzona Rockets; renamed GDT Bellinzona Snakes in 2024. Centro Sportivo, Bellinzona. Affiliated with HC Ambri-Piotta and HC Lugano."
+    },
+    {
+      "canonicalName": "EHC Chur",
+      "displayName": "EHC Chur",
+      "slug": "ehc-chur",
+      "leagueCode": "SL",
+      "country": "CH",
+      "category": "professional",
+      "aliases": [
+        "Chur",
+        "EHC Chur Capricorns",
+        "EHC Chur 1933",
+        "Capricorns"
+      ],
+      "externalRefs": {
+        "apiSportsHockeyTeamId": "919"
+      },
+      "branding": {
+        "primaryColor": "#E30613",
+        "secondaryColor": "#000000",
+        "alternateColor": "#FFFFFF",
+        "logoUrl": "https://ehc-chur.ch/wp-content/uploads/2024/07/ehcchur-logo-transparent.png",
+        "logoPath": "teams/assets/SL/ehc-chur/logo.png",
+        "sources": [
+          {
+            "aspect": "colors",
+            "citation": "https://ehc-chur.ch/wp-content/uploads/2025/07/2025.4_Statuten-EHC-Chur-Capricorns.pdf",
+            "quality": "official_federation_statutes",
+            "note": "The club statutes, article 5, state 'Die Vereinsfarben des EHC sind schwarz, weiss und rot.' Red #E30613 is sampled from the official crest and matches the red in the club's own 2026/27 kit reveal ('Schwarz. Weiss. Rot. Chur.')."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://ehc-chur.ch/",
+            "quality": "official_club_announcement",
+            "note": "White is one of the three statutory club colours and the light half of the crest, and the club's 2026/27 kit reveal leads with black, white and red. With a red primary and a black secondary, white is the only usable alternate."
+          },
+          {
+            "aspect": "logo",
+            "citation": "https://ehc-chur.ch/wp-content/uploads/2024/07/ehcchur-logo-transparent.png",
+            "quality": "official_mark",
+            "note": "Official crest PNG from the club's media library, 1587x1586 transparent, red ibex with EHC above and CHUR below. The club states the logo is registered with the IGE and that commercial use needs written permission; fair-use inclusion only."
+          }
+        ]
+      },
+      "status": "active",
+      "notes": "Promoted from the MyHockey League in 2024. Thomas Domenig Stadion, Chur. Renamed EHC Chur Capricorns in the 2025 statutes; still branded EHC Chur."
+    },
+    {
+      "canonicalName": "GCK Lions",
+      "displayName": "GCK Lions",
+      "slug": "gck-lions",
+      "leagueCode": "SL",
+      "country": "CH",
+      "category": "professional",
+      "aliases": [
+        "GC Küsnacht Lions",
+        "GCK",
+        "Küsnacht Lions",
+        "Grasshopper Club Küsnacht"
+      ],
+      "externalRefs": {
+        "apiSportsHockeyTeamId": "562"
+      },
+      "branding": {
+        "primaryColor": "#002647",
+        "secondaryColor": "#0092CC",
+        "alternateColor": "#E40613",
+        "logoUrl": "https://www.gcklions.ch/fileadmin/user_upload/Grafiken/logos/gck-lions-logo.svg",
+        "logoPath": "teams/assets/SL/gck-lions/logo.svg",
+        "sources": [
+          {
+            "aspect": "colors",
+            "citation": "https://www.gcklions.ch/",
+            "quality": "official_team_site",
+            "note": "The club site is built on three palette values that also appear as fills in the inline crest SVG: navy #002647 (25 declarations), light blue #0092CC and red #E40613. Eurohockey records the club colours as blue, white and red."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://www.gcklions.ch/",
+            "quality": "official_team_site",
+            "note": "Red #E40613 is the third colour of the club palette and the lion's head in the crest. It is the only GCK colour far enough from the navy primary in hue to be useful, and it clears 3:1 on #0D1117."
+          },
+          {
+            "aspect": "logo",
+            "citation": "https://www.gcklions.ch/fileadmin/user_upload/Grafiken/logos/gck-lions-logo.svg",
+            "quality": "official_mark",
+            "note": "Official crest SVG taken from the club site's inline vector mark (the file itself is not served as a standalone asset), 107x102 units, red lion head over GCK LIONS lettering. Club copyright, fair-use inclusion."
+          }
+        ]
+      },
+      "status": "active",
+      "notes": "Farm team of the ZSC Lions, so the club shares the ZSC navy/light-blue/red family. Kunsteisbahn Küsnacht. Swiss champions 1966 as Grasshopper Club Zürich."
+    },
+    {
+      "canonicalName": "HC La Chaux-de-Fonds",
+      "displayName": "HC La Chaux-de-Fonds",
+      "slug": "hc-la-chaux-de-fonds",
+      "leagueCode": "SL",
+      "country": "CH",
+      "category": "professional",
+      "aliases": [
+        "La Chaux-de-Fonds",
+        "HCC",
+        "HC La TChaux",
+        "La TChaux",
+        "HCC Les Abeilles"
+      ],
+      "externalRefs": {
+        "apiSportsHockeyTeamId": "564"
+      },
+      "branding": {
+        "primaryColor": "#001D38",
+        "secondaryColor": "#BE9E55",
+        "alternateColor": "#BE9E55",
+        "logoUrl": "https://www.hccnet.ch/wp-content/uploads/2023/08/logo-hcc-1.png",
+        "logoPath": "teams/assets/SL/hc-la-chaux-de-fonds/logo.png",
+        "sources": [
+          {
+            "aspect": "colors",
+            "citation": "https://www.hccnet.ch/wp-content/uploads/2023/08/logo-hcc-1.png",
+            "quality": "derived_from_logo",
+            "note": "Navy #001D38 and gold #BE9E55 are the two colours of the official shield crest, sampled from the 420x460 PNG the club publishes. The club site's own palette (#1A2352, #182460) sits in the same navy family. EliteProspects records the colours as Blue + Gold."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://www.hccnet.ch/wp-content/uploads/2023/08/logo-hcc-1.png",
+            "quality": "derived_from_logo",
+            "note": "Gold is the club's only chromatic colour besides navy and is the hornet and border of the crest. The club does sell a third jersey but does not publish its colourway, so the crest gold is used and labelled as estimated from the crest rather than a kit photo. Because HCC's usable palette is navy and gold, alternateColor intentionally duplicates secondaryColor."
+          },
+          {
+            "aspect": "logo",
+            "citation": "https://www.hccnet.ch/wp-content/uploads/2023/08/logo-hcc-1.png",
+            "quality": "official_mark",
+            "note": "Official shield crest PNG from the club's WordPress uploads, 420x460, with the gold hornet, the HCC monogram and 'HC LA CHAUX-DE-FONDS DEPUIS 1919'. Club copyright, fair-use inclusion."
+          }
+        ]
+      },
+      "status": "active",
+      "notes": "Swiss League runners-up and Swiss Cup winners in 2026. Patinoire des Mélèzes. Nicknamed Les Abeilles."
+    },
+    {
+      "canonicalName": "EHC Olten",
+      "displayName": "EHC Olten",
+      "slug": "ehc-olten",
+      "leagueCode": "SL",
+      "country": "CH",
+      "category": "professional",
+      "aliases": [
+        "Olten",
+        "EHCO",
+        "EHC Olten 1934",
+        "Power-Mouse"
+      ],
+      "externalRefs": {
+        "apiSportsHockeyTeamId": "569"
+      },
+      "branding": {
+        "primaryColor": "#009859",
+        "secondaryColor": "#000000",
+        "alternateColor": "#FFFFFF",
+        "logoUrl": "https://cdn.prod.website-files.com/6992f260eb445f35fd0a3a83/69f9de82957a745fe7ccf93e_EHCO_Logo_Primary_RGB.svg",
+        "logoPath": "teams/assets/SL/ehc-olten/logo.svg",
+        "sources": [
+          {
+            "aspect": "colors",
+            "citation": "https://www.ehco.ch/aktuelles/der-ehc-olten-startet-frischgemacht-in-ein-neues-kapitel",
+            "quality": "official_team_site",
+            "note": "The club's May 2026 rebrand release ('Alte Liebe, neue Schiene') states green and white stay the leading club colours and black newly replaces the former supplementary yellow. Green #009859 is the site's brand token and the fill of the primary logo SVG (#00A75F in the vector)."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://contehockeyshop.ch/de/ehc-olten-trikot-away-26-27-authentic.html",
+            "quality": "official_shop",
+            "note": "The official merchandise partner describes the 2026/27 away jersey as coming in white ('Das Away-Trikot kommt in Weiss daher') with the Solothurn coat of arms. White is therefore the verified away colour; with green as primary and black as secondary there is no third chromatic option in the new brand."
+          },
+          {
+            "aspect": "logo",
+            "citation": "https://cdn.prod.website-files.com/6992f260eb445f35fd0a3a83/69f9de82957a745fe7ccf93e_EHCO_Logo_Primary_RGB.svg",
+            "quality": "official_mark",
+            "note": "Official primary logo SVG (EHCO monogram in a rhombus, pine trees, 1934) served from the club's own Webflow CDN. Club copyright, fair-use inclusion."
+          }
+        ]
+      },
+      "status": "active",
+      "notes": "Rebranded for 2026/27, dropping the Powermouse era of 1993-2026 and the yellow supplementary colour. Kleinholz, Olten. Largest sports club in canton Solothurn."
+    },
+    {
+      "canonicalName": "HC Thurgau",
+      "displayName": "HC Thurgau",
+      "slug": "hc-thurgau",
+      "leagueCode": "SL",
+      "country": "CH",
+      "category": "professional",
+      "aliases": [
+        "Thurgau",
+        "HCT",
+        "HC Thurgau Weinfelden",
+        "Leuen"
+      ],
+      "externalRefs": {
+        "apiSportsHockeyTeamId": "575"
+      },
+      "branding": {
+        "primaryColor": "#005E23",
+        "secondaryColor": "#FFDC00",
+        "alternateColor": "#FFFFFF",
+        "logoUrl": "https://www.hcthurgau.ch/_assets/9936fbff2fa9683e2f00411c767453f4/Images/logo.svg",
+        "logoPath": "teams/assets/SL/hc-thurgau/logo.svg",
+        "sources": [
+          {
+            "aspect": "colors",
+            "citation": "https://www.hcthurgau.ch/_assets/9936fbff2fa9683e2f00411c767453f4/Images/logo.svg",
+            "quality": "official_mark",
+            "note": "Green #005E23, yellow #FFDC00, red #E2000B and black #181716 are the four fills of the official crest SVG. Green is the prescribed dark home colour for 2026/27 and yellow is the accent, per the club's kit release as reported by the Thurgauer Zeitung."
+          },
+          {
+            "aspect": "logo",
+            "citation": "https://www.hcthurgau.ch/_assets/9936fbff2fa9683e2f00411c767453f4/Images/logo.svg",
+            "quality": "official_mark",
+            "note": "Official crest SVG served from the club's Contao asset pipeline, 187x213 units, diamond shield with the HCT monogram and the lion head. Club copyright, fair-use inclusion."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://www.thurgauerzeitung.ch/sport/hcthurgau/hc-thurgau-so-sehen-die-neuen-trikots-der-saison-202627-aus-ld.4213142",
+            "quality": "official_club_announcement",
+            "note": "The 2026/27 away kit base is white ('Weiss jene des hellen Auswärtstrikots'), with green numbers and stronger yellow accents. White is the away base and is used as the alternate, per the away-base-first rule. Yellow remains the crest accent and is not carried here."
+          }
+        ]
+      },
+      "status": "active",
+      "notes": "Weinfelden, Güttingersreuti. The 2026/27 kit keeps green as the home colour and moves names and numbers from yellow to white for contrast."
+    },
+    {
+      "canonicalName": "Steinbach Black Wings Linz",
+      "displayName": "Steinbach Black Wings Linz",
+      "slug": "black-wings-linz",
+      "leagueCode": "ICEHL",
+      "country": "AT",
+      "category": "professional",
+      "aliases": [
+        "Black Wings Linz",
+        "Linz",
+        "EHC Black Wings Linz",
+        "Steinbach Black Wings"
+      ],
+      "externalRefs": {
+        "apiSportsHockeyTeamId": "1017"
+      },
+      "branding": {
+        "primaryColor": "#231F20",
+        "secondaryColor": "#F57F13",
+        "alternateColor": "#F57F13",
+        "logoUrl": "https://www.ice.hockey/images/logos/teams/BWL.svg",
+        "logoPath": "teams/assets/ICEHL/black-wings-linz/logo.svg",
+        "sources": [
+          {
+            "aspect": "colors",
+            "citation": "https://www.ice.hockey/images/logos/teams/BWL.svg",
+            "quality": "official_league_site",
+            "note": "The official 1000x1000 league crest uses black #231F20, orange #F57F13 and petrol #2298B7. The club's own 2026/27 kit release says Linz traditionally play home games in black, travel in white, and that the new pants, gloves and goalie gear mark a return to the traditional petrol."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://www.blackwings.at/news/black-wings-praesentieren-neue-trikots/",
+            "quality": "official_club_announcement",
+            "note": "The club states the deep-rooted orange gets its own 3rd jersey for 2026/27, worn at selected home games; the fanshop lists it as 'Black Wings 3rd Jersey 2026_2027 orange'. Orange is therefore a real alternate kit colour, not just a trim colour. alternateColor intentionally duplicates secondaryColor."
+          },
+          {
+            "aspect": "logo",
+            "citation": "https://www.ice.hockey/images/logos/teams/BWL.svg",
+            "quality": "official_league_site",
+            "note": "Official 1000x1000 club crest published by the league at ice.hockey for its media and standings use. Club copyright, fair-use inclusion."
+          }
+        ]
+      },
+      "status": "active",
+      "notes": "Linz AG Eisarena. The black primary is the darkest in this dataset (1.16:1 on #0D1117), which is exactly why a bright alternate matters for this club."
+    },
+    {
+      "canonicalName": "Hydro Fehérvár AV19",
+      "displayName": "Hydro Fehérvár AV19",
+      "slug": "fehervar-av19",
+      "leagueCode": "ICEHL",
+      "country": "HU",
+      "category": "professional",
+      "aliases": [
+        "Fehervar AV19",
+        "Fehérvár AV19",
+        "Alba Volán",
+        "SAPA Fehérvár",
+        "AV19"
+      ],
+      "externalRefs": {
+        "apiSportsHockeyTeamId": "747"
+      },
+      "branding": {
+        "primaryColor": "#0D2548",
+        "secondaryColor": "#FFFFFF",
+        "alternateColor": "#14B1E7",
+        "logoUrl": "https://www.ice.hockey/images/logos/teams/AVS.svg",
+        "logoPath": "teams/assets/ICEHL/fehervar-av19/logo.svg",
+        "sources": [
+          {
+            "aspect": "colors",
+            "citation": "https://www.ice.hockey/images/logos/teams/AVS.svg",
+            "quality": "official_league_site",
+            "note": "Navy #0D2548 and white are the two fills of the official 1000x1000 league crest (castle gate and FEHÉRVÁR banner). The club site is built on #14B1E7, #0078B9, #2484C6 and #002652, and Hungarian Wikipedia records the team colours as blue and white."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://www.fehervarav19.hu/",
+            "quality": "official_team_site",
+            "note": "Light blue #14B1E7 is the club's own primary web token (71 declarations in its layout CSS) and the accent across its branding. APPROVED EXCEPTION to the 30-degree hue rule: the club's palette is one blue family plus white, so no chromatic alternate at a larger hue distance exists without inventing a colour. The lightness gap (1.24:1 versus 7.64:1 on #0D1117) is what separates the pair. White was rejected as the alternate because it would collide with the many white-away clubs."
+          },
+          {
+            "aspect": "logo",
+            "citation": "https://www.ice.hockey/images/logos/teams/AVS.svg",
+            "quality": "official_league_site",
+            "note": "Official 1000x1000 crest from ice.hockey. Club copyright, fair-use inclusion."
+          }
+        ]
+      },
+      "status": "active",
+      "notes": "Székesfehérvár, MET Aréna. Sponsored name since 2019 (Hydro Extrusion Hungary extended to 2028). API-Sports lists the club under the Austrian country code."
+    },
+    {
+      "canonicalName": "Ferencvárosi TC",
+      "displayName": "Ferencvárosi TC",
+      "slug": "ferencvaros",
+      "leagueCode": "ICEHL",
+      "country": "HU",
+      "category": "professional",
+      "aliases": [
+        "Ferencvaros",
+        "Ferencváros",
+        "FTC",
+        "Fradi",
+        "Ferencvárosi TC"
+      ],
+      "externalRefs": {
+        "apiSportsHockeyTeamId": "276"
+      },
+      "branding": {
+        "primaryColor": "#006B37",
+        "secondaryColor": "#A28A00",
+        "alternateColor": "#FFFFFF",
+        "logoUrl": "https://www.ice.hockey/images/logos/teams/FTC.svg",
+        "logoPath": "teams/assets/ICEHL/ferencvaros/logo.svg",
+        "sources": [
+          {
+            "aspect": "colors",
+            "citation": "https://www.ice.hockey/images/logos/teams/FTC.svg",
+            "quality": "official_league_site",
+            "note": "Green #006B37 and gold #A28A00 with white are the fills of the official 1000x1000 league crest. The club's own kit article describes a darker 'Fradi green' base with thin gold striping, replacing the previous lighter green."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://www.fradi.hu/jegkorong/ferfi-jegkorong/hirek/mar-kaphato-hokisaink-2025-26-os-hivatalos-meze",
+            "quality": "official_club_announcement",
+            "note": "The club's kit article states the home jersey is dominated by green while the away jersey brings white to the fore ('a hazai meccseken viselt szerelésen főleg a zöld szín dominál, míg a vendégmezen a fehér kerül előtérbe'). White is the literal away colour."
+          },
+          {
+            "aspect": "logo",
+            "citation": "https://www.ice.hockey/images/logos/teams/FTC.svg",
+            "quality": "official_league_site",
+            "note": "Official 1000x1000 crest from ice.hockey, the green-and-white striped shield with the gold FERENCVÁROSI TORNA CLUB ring and three stars. Club copyright, fair-use inclusion."
+          }
+        ]
+      },
+      "status": "active",
+      "notes": "Budapest, FTC home rink. Nine-time Hungarian champion; joined the ICE Hockey League for 2025/26. The green/white pairing is the club's identity across all sports."
+    },
+    {
+      "canonicalName": "Moser Medical Graz99ers",
+      "displayName": "Moser Medical Graz99ers",
+      "slug": "graz99ers",
+      "leagueCode": "ICEHL",
+      "country": "AT",
+      "category": "professional",
+      "aliases": [
+        "Graz99ers",
+        "Graz 99ers",
+        "EC Graz 99ers",
+        "99ers",
+        "Graz"
+      ],
+      "externalRefs": {
+        "apiSportsHockeyTeamId": "748"
+      },
+      "branding": {
+        "primaryColor": "#F25B22",
+        "secondaryColor": "#231F20",
+        "alternateColor": "#FFFFFF",
+        "logoUrl": "https://www.ice.hockey/images/logos/teams/G99.svg",
+        "logoPath": "teams/assets/ICEHL/graz99ers/logo.svg",
+        "sources": [
+          {
+            "aspect": "colors",
+            "citation": "https://www.ice.hockey/images/logos/teams/G99.svg",
+            "quality": "official_league_site",
+            "note": "Orange #F25B22 is the fill of the official 1000x1000 league crest. The club site runs on #FF6600 orange with #0A0000 black (157 and 62 declarations), and EliteProspects records the team colours as Orange + Black."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://www.ice.hockey/images/logos/teams/G99.svg",
+            "quality": "derived_from_logo",
+            "note": "Graz publish only orange and black as brand colours, so there is no chromatic third colour to use; white is the white in the crest and the light kit base used for the Champions Hockey League away set. Labelled as derived from the crest, not from a published kit hex."
+          },
+          {
+            "aspect": "logo",
+            "citation": "https://www.ice.hockey/images/logos/teams/G99.svg",
+            "quality": "official_league_site",
+            "note": "Official 1000x1000 crest from ice.hockey. Club copyright, fair-use inclusion."
+          }
+        ]
+      },
+      "status": "active",
+      "notes": "Austrian champions 2026. Eisstadion Graz-Liebenau. The orange primary reads well on dark (5.67:1), so the alternate matters less here than for the near-black clubs."
+    },
+    {
+      "canonicalName": "HK Olimpija Ljubljana",
+      "displayName": "HK Olimpija Ljubljana",
+      "slug": "hk-olimpija",
+      "leagueCode": "ICEHL",
+      "country": "SI",
+      "category": "professional",
+      "aliases": [
+        "HK Olimpija",
+        "Olimpija Ljubljana",
+        "Olimpija",
+        "Zmaji",
+        "HDD Olimpija"
+      ],
+      "externalRefs": {
+        "apiSportsHockeyTeamId": "507"
+      },
+      "branding": {
+        "primaryColor": "#2DB279",
+        "secondaryColor": "#FFFFFF",
+        "alternateColor": "#FFFFFF",
+        "logoUrl": "https://www.ice.hockey/images/logos/teams/OLL.svg",
+        "logoPath": "teams/assets/ICEHL/hk-olimpija/logo.svg",
+        "sources": [
+          {
+            "aspect": "colors",
+            "citation": "https://www.ice.hockey/images/logos/teams/OLL.svg",
+            "quality": "official_league_site",
+            "note": "Green #2DB279 is the fill of the official 1000x1000 league crest (the dragon), and the same green is the only colour token in the club site's crest SVG. API-Sports records the colours as Green, White; English Wikipedia records green, white and black."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://en.wikipedia.org/wiki/HK_Olimpija",
+            "quality": "encyclopedic_summary",
+            "note": "English Wikipedia states the club plays home matches in mostly green and that the away kits are predominantly white, and the club shop sells a separate away dress (dres gostujoči). White is therefore the away colour; the club has no chromatic third colour apart from black, which is unusable on a dark surface."
+          },
+          {
+            "aspect": "logo",
+            "citation": "https://www.ice.hockey/images/logos/teams/OLL.svg",
+            "quality": "official_league_site",
+            "note": "Official 1000x1000 crest from ice.hockey: the green dragon silhouette with the hockey stick. Club copyright, fair-use inclusion."
+          }
+        ]
+      },
+      "status": "active",
+      "notes": "Ljubljana, Tivoli Hall. Colours follow the Ljubljana city flag, green and white; nicknamed Zmaji (the Dragons). API-Sports gives the colours as names only, no hex."
+    },
+    {
+      "canonicalName": "EC-KAC",
+      "displayName": "EC-KAC",
+      "slug": "ec-kac",
+      "leagueCode": "ICEHL",
+      "country": "AT",
+      "category": "professional",
+      "aliases": [
+        "KAC",
+        "EC KAC",
+        "Klagenfurt",
+        "EC-KAC Klagenfurt",
+        "Rotjacken"
+      ],
+      "externalRefs": {
+        "apiSportsHockeyTeamId": "749"
+      },
+      "branding": {
+        "primaryColor": "#E30513",
+        "secondaryColor": "#FFFFFF",
+        "alternateColor": "#FFFFFF",
+        "logoUrl": "https://www.ice.hockey/images/logos/teams/KAC.svg",
+        "logoPath": "teams/assets/ICEHL/ec-kac/logo.svg",
+        "sources": [
+          {
+            "aspect": "colors",
+            "citation": "https://www.kac.at/",
+            "quality": "official_team_site",
+            "note": "Red #E30513 is the club site's brand token (85 declarations, with #CA0411 as the darker step) and matches the red of the official league crest. The club is nicknamed Die Rotjacken, the red jackets."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://www.the-sports.org/ice-hockey-ec-kac-klagenfurt-results-identity-equ6125.html",
+            "quality": "encyclopedic_summary",
+            "note": "KAC's colours are red and white, with the away jersey white. White is the only club colour besides the red primary and the grey in the crest, and it is the verified light kit base used for the away and CHL away sets."
+          },
+          {
+            "aspect": "logo",
+            "citation": "https://www.ice.hockey/images/logos/teams/KAC.svg",
+            "quality": "official_league_site",
+            "note": "Official 1000x1000 crest from ice.hockey: the red oval with the white KAC monogram. Club copyright, fair-use inclusion."
+          }
+        ]
+      },
+      "status": "active",
+      "notes": "Klagenfurt, Stadthalle. Record Austrian champion; founded 1909. The red primary clears AA large text on dark at 4.32:1."
+    },
+    {
+      "canonicalName": "EC Red Bull Salzburg",
+      "displayName": "EC Red Bull Salzburg",
+      "slug": "ec-red-bull-salzburg",
+      "leagueCode": "ICEHL",
+      "country": "AT",
+      "category": "professional",
+      "aliases": [
+        "Red Bull Salzburg",
+        "EC Salzburg",
+        "RBS",
+        "Salzburg",
+        "Die Bullen"
+      ],
+      "externalRefs": {
+        "apiSportsHockeyTeamId": "751"
+      },
+      "branding": {
+        "primaryColor": "#E31449",
+        "secondaryColor": "#0A1D3D",
+        "alternateColor": "#FCD205",
+        "logoUrl": "https://www.ice.hockey/images/logos/teams/RBS.svg",
+        "logoPath": "teams/assets/ICEHL/ec-red-bull-salzburg/logo.svg",
+        "sources": [
+          {
+            "aspect": "colors",
+            "citation": "https://www.ice.hockey/images/logos/teams/RBS.svg",
+            "quality": "official_league_site",
+            "note": "Red #E31449, navy #0A1D3D, gold #FCD205 and white are the fills of the official 1000x1000 league crest (two charging bulls in front of a gold sun over a blue shield)."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://www.ice.hockey/images/logos/teams/RBS.svg",
+            "quality": "derived_from_logo",
+            "note": "Gold is the sun behind the bulls in the crest and the only chromatic colour in the palette that is neither the red primary nor the navy secondary. Estimated from the crest; the club shop describes the away jersey only as carrying team-colour stripes, with no colourway stated."
+          },
+          {
+            "aspect": "logo",
+            "citation": "https://www.ice.hockey/images/logos/teams/RBS.svg",
+            "quality": "official_league_site",
+            "note": "Official 1000x1000 crest from ice.hockey. Club copyright, fair-use inclusion. The redbullshop.com asset host blocks scripted downloads, so the league-published crest is the stored file."
+          }
+        ]
+      },
+      "status": "active",
+      "notes": "Eisarena Salzburg. The away jersey is sold as ECS Away Jersey 26/27 with a forechecking-inspired wave print. Gold is a documented club colour (PMS 109 C family)."
+    },
+    {
+      "canonicalName": "HC TIWAG Innsbruck",
+      "displayName": "HC TIWAG Innsbruck",
+      "slug": "hc-innsbruck",
+      "leagueCode": "ICEHL",
+      "country": "AT",
+      "category": "professional",
+      "aliases": [
+        "TWK Innsbruck",
+        "HC Innsbruck",
+        "Innsbruck",
+        "Die Haie",
+        "HC TIWAG Innsbruck - Die Haie"
+      ],
+      "externalRefs": {
+        "apiSportsHockeyTeamId": "752"
+      },
+      "branding": {
+        "primaryColor": "#244BA6",
+        "secondaryColor": "#EE2C30",
+        "alternateColor": "#EE2C30",
+        "logoUrl": "https://www.ice.hockey/images/logos/teams/HCI.svg",
+        "logoPath": "teams/assets/ICEHL/hc-innsbruck/logo.svg",
+        "sources": [
+          {
+            "aspect": "colors",
+            "citation": "https://www.ice.hockey/images/logos/teams/HCI.svg",
+            "quality": "official_league_site",
+            "note": "Blue #244BA6 (44 fills) and red #EE2C30 (4 fills) with white are the fills of the official 1000x1000 league crest, the shark over the TIROLER WASSERKRAFT INNSBRUCK ring. The club site carries #003789 and #D42323, the same two families."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://www.ice.hockey/images/logos/teams/HCI.svg",
+            "quality": "official_league_site",
+            "note": "Innsbruck has exactly two chromatic club colours, the blue and the red of the crest ring and DIE HAIE banner. Red is used as the alternate because it is the only colour that differs from the blue primary in hue and still clears 3:1 on #0D1117 (4.54:1). Innsbruck only has the two, so alternateColor intentionally duplicates secondaryColor."
+          },
+          {
+            "aspect": "logo",
+            "citation": "https://www.ice.hockey/images/logos/teams/HCI.svg",
+            "quality": "official_league_site",
+            "note": "Official 1000x1000 crest from ice.hockey. Club copyright, fair-use inclusion."
+          }
+        ]
+      },
+      "status": "active",
+      "notes": "Olympiaworld Innsbruck. Branded HC TIWAG Innsbruck - Die Haie; API-Sports lists the club as TWK Innsbruck. Blue primary sits at 2.37:1 on #0D1117, so the alternate carries real weight here."
+    },
+    {
+      "canonicalName": "HC Pustertal",
+      "displayName": "HC Pustertal",
+      "slug": "hc-pustertal",
+      "leagueCode": "ICEHL",
+      "country": "IT",
+      "category": "professional",
+      "aliases": [
+        "Val Pusteria",
+        "Pustertal",
+        "HC Pustertal Wölfe",
+        "HC Falkensteiner Pustertal",
+        "Wolves",
+        "Lupi"
+      ],
+      "externalRefs": {
+        "apiSportsHockeyTeamId": "296"
+      },
+      "branding": {
+        "primaryColor": "#231F20",
+        "secondaryColor": "#FBC707",
+        "alternateColor": "#FBC707",
+        "logoUrl": "https://www.ice.hockey/images/logos/teams/HCP.svg",
+        "logoPath": "teams/assets/ICEHL/hc-pustertal/logo.svg",
+        "sources": [
+          {
+            "aspect": "colors",
+            "citation": "https://www.ice.hockey/images/logos/teams/HCP.svg",
+            "quality": "official_league_site",
+            "note": "Black #231F20 and yellow #FBC707 with white are the fills of the official 1000x1000 league crest, the wolf head inside the Pustertal / Val Pusteria ring. German Wikipedia and EliteProspects both record the club colours as black and yellow."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://www.ice.hockey/images/logos/teams/HCP.svg",
+            "quality": "official_league_site",
+            "note": "Yellow is the second of the club's two colours and the only chromatic one. It is used as the alternate because the black primary is one of the darkest in this dataset (1.16:1 on #0D1117) and needs a bright partner. Pustertal only has the two, so alternateColor intentionally duplicates secondaryColor."
+          },
+          {
+            "aspect": "logo",
+            "citation": "https://www.ice.hockey/images/logos/teams/HCP.svg",
+            "quality": "official_league_site",
+            "note": "Official 1000x1000 crest from ice.hockey. Club copyright, fair-use inclusion. hcpustertal.com blocks scripted downloads behind a bot challenge."
+          }
+        ]
+      },
+      "status": "active",
+      "notes": "Bruneck / Brunico, Intercable Arena. ICEHL finalists in 2026. API-Sports lists the club as Val Pusteria."
+    },
+    {
+      "canonicalName": "Vienna Capitals",
+      "displayName": "Vienna Capitals",
+      "slug": "vienna-capitals",
+      "leagueCode": "ICEHL",
+      "country": "AT",
+      "category": "professional",
+      "aliases": [
+        "Capitals",
+        "VIC",
+        "Vienna",
+        "We Are The Caps",
+        "spusu Vienna Capitals"
+      ],
+      "externalRefs": {
+        "apiSportsHockeyTeamId": "753"
+      },
+      "branding": {
+        "primaryColor": "#FFF200",
+        "secondaryColor": "#1E1B00",
+        "alternateColor": "#E21D24",
+        "logoUrl": "https://www.ice.hockey/images/logos/teams/VIC.svg",
+        "logoPath": "teams/assets/ICEHL/vienna-capitals/logo.svg",
+        "sources": [
+          {
+            "aspect": "colors",
+            "citation": "https://www.ice.hockey/images/logos/teams/VIC.svg",
+            "quality": "official_league_site",
+            "note": "Yellow #FFF200 (11 fills), near-black #1E1B00 (16 fills) and red #E21D24 (2 fills) are the fills of the official 1000x1000 league crest, the vienna capitals wordmark over the flame. Yellow is the signature colour and is carried as primary."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://shop.vienna-capitals.at/products/trikot-away-mit-wunschbeflockung-2026-27",
+            "quality": "official_shop",
+            "note": "The official away jersey product page describes the club as 'Schwarz-Gelb im Herzen' with red in the crest and on the away trim. Red is used as the alternate because it is the only chromatic club colour besides the yellow primary; the near-black secondary is unusable on a dark surface."
+          },
+          {
+            "aspect": "logo",
+            "citation": "https://www.ice.hockey/images/logos/teams/VIC.svg",
+            "quality": "official_league_site",
+            "note": "Official 1000x1000 crest from ice.hockey. Club copyright, fair-use inclusion."
+          }
+        ]
+      },
+      "status": "active",
+      "notes": "Erste Bank Arena, Vienna. The yellow primary is the brightest in this dataset at 16.18:1 on #0D1117, which is why its alternate matters less for the away-colour case."
+    },
+    {
+      "canonicalName": "EC iDM Wärmepumpen VSV",
+      "displayName": "EC iDM Wärmepumpen VSV",
+      "slug": "ec-vsv",
+      "leagueCode": "ICEHL",
+      "country": "AT",
+      "category": "professional",
+      "aliases": [
+        "VSV",
+        "EC VSV",
+        "Villach",
+        "EC Villacher SV",
+        "Adler",
+        "Die Adler"
+      ],
+      "externalRefs": {
+        "apiSportsHockeyTeamId": "754"
+      },
+      "branding": {
+        "primaryColor": "#2D4794",
+        "secondaryColor": "#FFFFFF",
+        "alternateColor": "#FFB81C",
+        "logoUrl": "https://www.ice.hockey/images/logos/teams/VSV.svg",
+        "logoPath": "teams/assets/ICEHL/ec-vsv/logo.svg",
+        "sources": [
+          {
+            "aspect": "colors",
+            "citation": "https://www.ice.hockey/images/logos/teams/VSV.svg",
+            "quality": "official_league_site",
+            "note": "Blue #2D4794 (44 fills) with white (200 fills), grey #909696 and black are the fills of the official 1000x1000 league crest, the eagle head over VSV. The club site's own preset tokens are --blau #001489, --gold #FFB81C and --stahl #9EA2A2."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://www.ecvsv.at/",
+            "quality": "official_team_site",
+            "note": "Gold #FFB81C is a named token in the club's own site palette (--wp--preset--color--gold) and the colour of the VSV lettering and stick in the crest. It is the only chromatic club colour besides the blue primary and reads at 10.93:1 on #0D1117."
+          },
+          {
+            "aspect": "logo",
+            "citation": "https://www.ice.hockey/images/logos/teams/VSV.svg",
+            "quality": "official_league_site",
+            "note": "Official 1000x1000 crest from ice.hockey. Club copyright, fair-use inclusion. The crest carries the iDM Wärmepumpen sponsor block, so a sponsor-free variant may be preferable if the club publishes one."
+          }
+        ]
+      },
+      "status": "active",
+      "notes": "Villach, Stadthalle. The blue primary sits at 2.20:1 on #0D1117, so the gold alternate is doing real work for this club."
     }
   ]
 }
