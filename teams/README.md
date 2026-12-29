@@ -18,18 +18,28 @@ Rules for the value:
 
 1. **It is the club's real alternate, not a convenient one.** Prefer, in order: the away jersey base colour, the third jersey base colour, then an officially published secondary brand colour. Say which one it is in the `sources` note.
 2. **It must read on `#0D1117`.** The dark-mode baseline surface is `#0D1117`; a colour that disappears into it is useless for a score bar or a widget snapshot.
-3. **It must differ in hue from `primaryColor`.** A darker or lighter shade of the primary does not solve a colour clash.
+3. **It must differ in hue from `primaryColor`.** A darker or lighter shade of the primary does not solve a colour clash. If a club's whole palette is one hue family, see [Approved exceptions](#approved-exceptions) rather than inventing a colour.
 4. **Do not reuse a white, black or near-black `secondaryColor` as the alternate** unless the club genuinely has no other colour, and say so in `sources.note`. Several clubs do fall into that bucket — a red-and-white club with no third kit really does only have white — and those records state it explicitly.
 5. **Every value needs a citation.** Add a `sources` entry with `"aspect": "alternateColor"`, a `citation` URL, a `quality` label, and a `note` that says whether the hex came from a published colour sheet, from club CSS, or was estimated from a kit photo or the crest. Never invent a hex.
 6. **Leave it off when it cannot be verified.** A missing `alternateColor` is better than a guessed one. The club is then listed in the pull request with the reason.
 
 Format: 6-digit uppercase hex, `^#[0-9A-F]{6}$`, same as `primaryColor` and `secondaryColor`.
 
-`teams_readability_report.py` prints, per club, the contrast of `primaryColor` and `alternateColor` against `#0D1117`, the hue distance between them, and near-black / near-white flags. It is **report only** and exits 0 regardless of what it flags.
+`teams_readability_report.py` prints, per club, the contrast of `primaryColor` and `alternateColor` against `#0D1117`, the hue distance between them, and near-black / near-white / low-contrast flags. It is **report only** and exits 0 regardless of what it flags.
 
 ```bash
 python3 teams_readability_report.py
 ```
+
+### Approved exceptions
+
+The hue rule is a rule, not an absolute. A club whose entire palette is a single hue family — one blue plus white, say — has no chromatic alternate at a useful hue distance, and the honest answers are either a white alternate or an exception. When an exception is taken it must be recorded here and in the club's `alternateColor` source note, so it is a decision a reviewer can see and reverse rather than a quiet inconsistency.
+
+| Club | Exception | Why |
+|---|---|---|
+| `fehervar-av19` | Alternate `#14B1E7` sits 20° from the `#0D2548` navy primary, below the 30° floor | Fehérvár's palette is one blue family plus white. There is no chromatic third colour to reach for, and white would collide with the many white-away clubs. The lightness gap (1.24:1 versus 7.64:1 on `#0D1117`) is what separates the pair. |
+
+Adding a row here is the only way to accept a hue-gap violation; the report will keep flagging the club so the exception stays visible.
 
 ## Logo assets (`teams/assets/`)
 

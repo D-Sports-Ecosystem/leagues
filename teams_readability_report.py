@@ -143,6 +143,11 @@ def evaluate(team):
         row["flags"].append("primary near-black")
     if near_white(primary):
         row["flags"].append("primary near-white")
+    # Contrast is checked separately from near-black: a mid-dark primary such as
+    # Barrie's #003A8A (1.78:1) or Innsbruck's #244BA6 (2.37:1) is not near-black
+    # but still misses the floor, and that is the case worth surfacing.
+    if row["primary_contrast"] < CONTRAST_MIN:
+        row["flags"].append("primary below 3.0:1 on #0D1117")
 
     if alternate:
         row["alternate_contrast"] = contrast_ratio(alternate, DARK_BG)
@@ -198,6 +203,7 @@ def main():
     print()
     with_alternate = [r for r in rows if r["alternate"]]
     flagged = [r for r in rows if r["flags"]]
+    low_primary = [r for r in rows if r["primary_contrast"] < CONTRAST_MIN]
     low_contrast = [r for r in rows if r["alternate_contrast"] is not None
                     and r["alternate_contrast"] < CONTRAST_MIN]
     hue_clash = [r for r in rows if r["hue_gap"] is not None and r["hue_gap"] < HUE_CLASH_MAX]
@@ -205,6 +211,8 @@ def main():
     print("Summary")
     print(f"  clubs evaluated                 : {len(rows)}")
     print(f"  with alternateColor             : {len(with_alternate)}")
+    print(f"  primary below {CONTRAST_MIN}:1 on dark    : {len(low_primary)}"
+          + (f" ({', '.join(r['slug'] for r in low_primary)})" if low_primary else ""))
     print(f"  alternate below {CONTRAST_MIN}:1 on dark  : {len(low_contrast)}"
           + (f" ({', '.join(r['slug'] for r in low_contrast)})" if low_contrast else ""))
     print(f"  alternate hue within {HUE_CLASH_MAX:.0f} deg    : {len(hue_clash)}"

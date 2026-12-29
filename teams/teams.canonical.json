@@ -213,7 +213,7 @@
       "branding": {
         "primaryColor": "#000000",
         "secondaryColor": "#FFED00",
-        "alternateColor": "#FFED00",
+        "alternateColor": "#FFFFFF",
         "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/HCL_Black_Logo_No_BG.png",
         "logoPath": "teams/assets/NL/hockey-club-lugano/logo.png",
         "sources": [
@@ -233,7 +233,7 @@
             "aspect": "alternateColor",
             "citation": "https://www.hclugano.ch/en/lugano_is_hockey_hcls_new_jersey.jspx2",
             "quality": "official_team_site",
-            "note": "The club's own 2026/27 kit release states the jersey is predominantly black at home and predominantly white away, with the Bianconeri yellow as the accent. Yellow is the only chromatic club colour, so it carries the alternate."
+            "note": "The club's own 2026/27 kit release states the jersey is 'predominantly black for home games and predominantly white for away games'. White is therefore the away base and is used as the alternate, per the away-base-first rule. The Bianconeri yellow stays the accent colour and is not carried here."
           }
         ]
       },
@@ -511,7 +511,7 @@
       "branding": {
         "primaryColor": "#003263",
         "secondaryColor": "#FFFFFF",
-        "alternateColor": "#79BDE8",
+        "alternateColor": "#ED6F48",
         "logoUrl": "https://upload.wikimedia.org/wikipedia/en/d/d3/Maine_Black_Bears_logo.svg",
         "logoPath": "teams/assets/NCAA-HockeyEast/maine-black-bears/logo.svg",
         "sources": [
@@ -531,7 +531,7 @@
             "aspect": "alternateColor",
             "citation": "https://umaine.edu/marcom/brand/visual-identity/",
             "quality": "official_university",
-            "note": "Maine Blue #79BDE8 (PANTONE 292) is a published UMaine classic-palette colour, alongside Dark Blue #082E58 and white. Note the readability report flags its hue as close to the navy primary; the lightness gap (1.47:1 versus 9.24:1 on #0D1117) keeps the pair apart."
+            "note": "Orange #ED6F48 (PANTONE 7417 C) is a published UMaine accent-palette colour. Maine Blue #79BDE8 was rejected as the alternate because it sits only 6 degrees from the navy primary, which is exactly the lighter-shade-of-the-primary case the sourcing rule forbids. Orange is the university's own accent, 190 degrees from the navy primary, and reads at 6.28:1 on #0D1117."
           }
         ]
       },
@@ -1157,7 +1157,7 @@
             "aspect": "alternateColor",
             "citation": "https://www.ehcarosa.ch/assets/logos/logo_ehcarosa.svg",
             "quality": "derived_from_logo",
-            "note": "Yellow is the crest's dominant second colour and the only chromatic option besides the blue. Estimated from the crest, not from a published hex sheet: the club publishes no brand PDF and no third jersey. Its light away kit is white, which would duplicate nothing useful on a dark surface, so the crest yellow carries the alternate. Because Arosa's usable palette is the blue and the yellow, alternateColor intentionally duplicates secondaryColor."
+            "note": "Yellow is the crest's dominant second colour and the only chromatic option besides the blue. The club publishes no brand PDF and no third jersey, and its shop lists only Heim and Auswärts kits (the away kit is the light one). Estimated from the crest, not from a published hex sheet, and kept as the alternate because a white alternate would add a second neutral to a palette that already has none."
           },
           {
             "aspect": "logo",
@@ -1474,7 +1474,7 @@
       "branding": {
         "primaryColor": "#005E23",
         "secondaryColor": "#FFDC00",
-        "alternateColor": "#FFDC00",
+        "alternateColor": "#FFFFFF",
         "logoUrl": "https://www.hcthurgau.ch/_assets/9936fbff2fa9683e2f00411c767453f4/Images/logo.svg",
         "logoPath": "teams/assets/SL/hc-thurgau/logo.svg",
         "sources": [
@@ -1485,16 +1485,16 @@
             "note": "Green #005E23, yellow #FFDC00, red #E2000B and black #181716 are the four fills of the official crest SVG. Green is the prescribed dark home colour for 2026/27 and yellow is the accent, per the club's kit release as reported by the Thurgauer Zeitung."
           },
           {
-            "aspect": "alternateColor",
-            "citation": "https://www.thurgauerzeitung.ch/sport/hcthurgau/hc-thurgau-so-sehen-die-neuen-trikots-der-saison-202627-aus-ld.4213142",
-            "quality": "official_club_announcement",
-            "note": "The 2026/27 away kit is white with green numbers and stronger yellow accents than the previous season; the club's own kit coverage calls yellow the third colour in the logo and says it is now more present in the away look. Yellow is used as the alternate because white would be the second white in a row in the same palette. alternateColor therefore duplicates secondaryColor, which is the correct answer for a two-chromatic-colour club."
-          },
-          {
             "aspect": "logo",
             "citation": "https://www.hcthurgau.ch/_assets/9936fbff2fa9683e2f00411c767453f4/Images/logo.svg",
             "quality": "official_mark",
             "note": "Official crest SVG served from the club's Contao asset pipeline, 187x213 units, diamond shield with the HCT monogram and the lion head. Club copyright, fair-use inclusion."
+          },
+          {
+            "aspect": "alternateColor",
+            "citation": "https://www.thurgauerzeitung.ch/sport/hcthurgau/hc-thurgau-so-sehen-die-neuen-trikots-der-saison-202627-aus-ld.4213142",
+            "quality": "official_club_announcement",
+            "note": "The 2026/27 away kit base is white ('Weiss jene des hellen Auswärtstrikots'), with green numbers and stronger yellow accents. White is the away base and is used as the alternate, per the away-base-first rule. Yellow remains the crest accent and is not carried here."
           }
         ]
       },
@@ -1581,7 +1581,7 @@
             "aspect": "alternateColor",
             "citation": "https://www.fehervarav19.hu/",
             "quality": "official_team_site",
-            "note": "Light blue #14B1E7 is the club's own primary web token (71 declarations in its layout CSS) and the accent across its branding. It is used as the alternate ahead of white because white would collide with the many white-away clubs. The readability report flags its hue as close to the navy primary; the lightness gap (1.24:1 versus 7.64:1 on #0D1117) keeps the pair distinguishable."
+            "note": "Light blue #14B1E7 is the club's own primary web token (71 declarations in its layout CSS) and the accent across its branding. APPROVED EXCEPTION to the 30-degree hue rule: the club's palette is one blue family plus white, so no chromatic alternate at a larger hue distance exists without inventing a colour. The lightness gap (1.24:1 versus 7.64:1 on #0D1117) is what separates the pair. White was rejected as the alternate because it would collide with the many white-away clubs."
           },
           {
             "aspect": "logo",
