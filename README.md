@@ -11,9 +11,14 @@ leagues/
 │       ├── logo.*                     # Official logo (SVG or PNG, highest available resolution)
 │       ├── colors.json                # Brand colors — primary, secondary, accent + accessible text colors for light & dark mode
 │       └── accessibility_report.json  # WCAG 2.1 contrast audit for all color pair combos
+├── teams/
+│   ├── teams.canonical.json           # Per-club records: canonical name, slug, league code, aliases, external IDs, branding
+│   ├── assets/<leagueCode>/<slug>/    # Per-club official crest
+│   └── README.md                      # Team schema, including branding.alternateColor
 ├── accessibility_audit.txt            # Full audit report across all leagues
 ├── accessibility_audit.py             # Script used to generate the audit
-└── add_text_colors.py                 # Script used to compute and write text colors
+├── add_text_colors.py                 # Script used to compute and write text colors
+└── teams_readability_report.py        # Report-only readability check for team branding colors
 ```
 
 ## Leagues
@@ -76,6 +81,22 @@ Each `colors.json` follows this structure:
 Each `text` block provides the highest-contrast readable text color (`#FFFFFF` or `#000000`) for every surface — chosen by WCAG 2.1 contrast ratio comparison against the surface color. The `contrast_ratio` is included for auditability. Dark mode background baseline is `#0D1117`.
 
 Colors are sourced from official websites, CSS custom properties, and brand guidelines where available.
+
+## Team records (`teams/`)
+
+Beyond the per-league palettes, `teams/teams.canonical.json` holds a record per club: a canonical name, stable slug, league code, aliases, external IDs, and a `branding` block with the club's `primaryColor`, `secondaryColor` and optional `alternateColor`, plus a cited `sources` entry for every colour.
+
+`alternateColor` (schema `1.2.0+`) is the colour a club actually uses as its alternate or away look. It exists so that when two clubs in a fixture have similar primary colours, one side can switch to a colour that still reads on the dark `#0D1117` surface instead of the score bar ending up red-on-red. It is optional: when a club's alternate cannot be verified from an official source, the field is left off rather than guessed.
+
+45 clubs are tracked today: the full 2026/27 Sky Swiss League field (10), the full 2026/27 win2day ICE Hockey League field (14), and 21 clubs across the NL, OHL, NHL, NCAA, USHL and D-Sports community leagues. See [`teams/README.md`](./teams/README.md) for the schema and sourcing rules.
+
+### Team readability report
+
+```bash
+python3 teams_readability_report.py
+```
+
+Prints, per club, the WCAG 2.1 contrast of `primaryColor` and `alternateColor` against the dark surface `#0D1117`, the hue distance between the two, and near-black / near-white flags. Report only — it never fails a build.
 
 ## Accessibility Audit
 
